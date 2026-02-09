@@ -1,0 +1,41 @@
+{
+  "name": "@codex/spatial-data-3d",
+  "version": "0.1.0",
+  "description": "High-performance agentic system that transforms raw spatial data into actionable 3D-rendered design intelligence",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --passWithNoTests",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "spatial-data",
+    "3d-rendering",
+    "floor-plan",
+    "design-intelligence",
+    "agentic"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.162.0",
+    "pdf-parse": "^1.1.1",
+    "sharp": "^0.33.2",
+    "uuid": "^9.0.0",
+    "zod": "^3.22.4",
+    "eventemitter3": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "@types/three": "^0.162.0",
+    "@types/uuid": "^9.0.7",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
